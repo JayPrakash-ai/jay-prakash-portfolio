@@ -1,16 +1,42 @@
-# React + Vite
+Jay Prakash Kumar – Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website!
 
-Currently, two official plugins are available:
+I am Jay Prakash Kumar, a B.Tech Computer Science Engineering student and aspiring Full Stack Developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+About Me
 
-## React Compiler
+I am passionate about building modern, responsive web applications and solving real-world problems through technology.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Skills
 
-## Expanding the ESLint configuration
+- HTML, CSS, JavaScript
+- React.js
+- Node.js and Express.js
+- Java and Data Structures & Algorithms
+- Git and GitHub
+- SQL and MongoDB
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Projects
+
+1. AI Resume Coach
+
+An application that analyzes resumes against job descriptions and provides skill-matching insights.
+
+GitHub: https://github.com/JayPrakash-ai/AI-Resume-Coach
+
+2. ShopSphere
+
+A multivendor e-commerce project.
+
+GitHub: https://github.com/JayPrakash-ai/shopsphere-Ecommerce
+
+Contact
+
+- GitHub: https://github.com/JayPrakash-ai
+- LinkedIn: https://linkedin.com/in/jay-prakash-kumar-298a26275
+- Email: kumarjayprakash2002@gmail.com
+
+---
+
+Thank you for visiting my portfolio!
